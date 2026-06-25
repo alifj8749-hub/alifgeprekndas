@@ -1,0 +1,95 @@
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Geprek Jontor - Pedasnya Kebangetan!</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome untuk Icon -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .hero-section { 
+            background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('https://images.unsplash.com/photo-1562967914-608f82629710?q=80&w=1200') no-repeat center center/cover; 
+            color: white; 
+            padding: 120px 0; 
+        }
+        .text-warning-custom { color: #ffcc00; }
+    </style>
+</head>
+<body>
+
+    <!-- NAVBAR (Gunakan di semua file) -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-danger sticky-top shadow-sm">
+        <div class="container">
+            <a class="navbar-brand fw-bold fs-3" href="index.html"><i class="fas fa-fire me-2 text-warning-custom"></i>Geprek Jontor</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto fw-semibold">
+                    <li class="nav-item"><a class="nav-link active" href="index.html">Beranda</a></li>
+                    <li class="nav-item"><a class="nav-link" href="tentang.html">Tentang</a></li>
+                    <li class="nav-item"><a class="nav-link" href="katalog.html">Katalog</a></li>
+                    <li class="nav-item"><a class="nav-link" href="bayar.html">Bayar</a></li>
+                    <li class="nav-item"><a class="nav-link" href="kontak.html">Kontak</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+<!-- Gunakan Header/Navbar yang sama dari index.html -->
+
+<main class="container py-5">
+    <div class="text-center mb-5">
+        <h2 class="fw-bold text-danger">Katalog Menu Favorit</h2>
+        <p class="text-muted">Pilih paket jagoanmu dan tentukan level pedasmu (Level 1 - 5)!</p>
+    </div>
+
+    <div class="row g-4">
+        <!-- Menu 1 -->
+        <div class="col-md-4">
+            <div class="card h-100 shadow-sm border-0">
+                <img src="https://images.unsplash.com/photo-1626082927389-6cd097cdc6ec?q=80&w=400" class="card-img-top rounded-top" alt="Geprek Original">
+                <div class="card-body">
+                    <span class="badge bg-danger mb-2">Best Seller</span>
+                    <h5 class="card-title fw-bold">Paket Geprek Jontor Original</h5>
+                    <p class="card-text text-muted">Nasi hangat + Ayam Geprek Krispi + Lalapan segar + Es Teh Manis.</p>
+                    <div class="d-flex justify-content-between align-items-center mt-4">
+                        <span class="fw-bold text-success fs-5">Rp 18.000</span>
+                        <a href="bayar.html" class="btn btn-danger btn-sm px-3">Pesan</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Menu 2 -->
+        <div class="col-md-4">
+            <div class="card h-100 shadow-sm border-0">
+                <img src="https://images.unsplash.com/photo-1606755962773-d324e0a13086?q=80&w=400" class="card-img-top rounded-top" alt="Geprek Keju">
+                <div class="card-body">
+                    <span class="badge bg-warning text-dark mb-2">Favorit</span>
+                    <h5 class="card-title fw-bold">Paket Geprek Mozzarella</h5>
+                    <p class="card-text text-muted">Nasi hangat + Ayam Geprek dengan lelehan keju mozzarella premium di atasnya.</p>
+                    <div class="d-flex justify-content-between align-items-center mt-4">
+                        <span class="fw-bold text-success fs-5">Rp 24.000</span>
+                        <a href="bayar.html" class="btn btn-danger btn-sm px-3">Pesan</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Menu 3 -->
+        <div class="col-md-4">
+            <div class="card h-100 shadow-sm border-0">
+                <img src="https://images.unsplash.com/photo-1551183053-bf91a1d81141?q=80&w=400" class="card-img-top rounded-top" alt="Geprek Matah">
+                <div class="card-body">
+                    <span class="badge bg-success mb-2">Segar</span>
+                    <h5 class="card-title fw-bold">Paket Geprek Sambal Matah</h5>
+                    <p class="card-text text-muted">Nasi hangat + Ayam Geprek dengan siraman sambal matah khas Bali yang segar.</p>
+                    <div class="d-flex justify-content-between align-items-center mt-4">
+                        <span class="fw-bold text-success fs-5">Rp 20.000</span>
+                        <a href="bayar.html" class="btn btn-danger btn-sm px-3">Pesan</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</main>
+
+<!-- Gunakan Footer yang sama dari index.html -->

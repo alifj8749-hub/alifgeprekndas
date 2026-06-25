@@ -1,0 +1,101 @@
+head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Geprek Jontor - Pedasnya Kebangetan!</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome untuk Icon -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .hero-section { 
+            background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('https://images.unsplash.com/photo-1562967914-608f82629710?q=80&w=1200') no-repeat center center/cover; 
+            color: white; 
+            padding: 120px 0; 
+        }
+        .text-warning-custom { color: #ffcc00; }
+    </style>
+</head>
+<body>
+
+    <!-- NAVBAR (Gunakan di semua file) -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-danger sticky-top shadow-sm">
+        <div class="container">
+            <a class="navbar-brand fw-bold fs-3" href="index.html"><i class="fas fa-fire me-2 text-warning-custom"></i>Geprek Jontor</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto fw-semibold">
+                    <li class="nav-item"><a class="nav-link active" href="index.html">Beranda</a></li>
+                    <li class="nav-item"><a class="nav-link" href="tentang.html">Tentang</a></li>
+                    <li class="nav-item"><a class="nav-link" href="katalog.html">Katalog</a></li>
+                    <li class="nav-item"><a class="nav-link" href="bayar.html">Bayar</a></li>
+                    <li class="nav-item"><a class="nav-link" href="kontak.html">Kontak</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+<!-- Gunakan Header/Navbar yang sama dari index.html -->
+
+<main class="container py-5" style="min-height: 75vh;">
+    <div class="row justify-content-center">
+        <div class="col-md-6">
+            <div class="card p-4 shadow border-0">
+                <h3 class="fw-bold text-center text-danger mb-4"><i class="fas fa-shopping-basket me-2"></i>Form Pemesanan</h3>
+                <form id="formGeprek">
+                    <div class="mb-3">
+                        <label class="form-label fw-semibold">Nama Pemesan</label>
+                        <input type="text" class="form-control" id="nama" required placeholder="Masukkan nama Anda">
+                    </div>
+                    <div class="mb-3">
+                        <label class="form-label fw-semibold">Pilih Menu</label>
+                        <select class="form-select" id="menu" required>
+                            <option value="">-- Pilih Paket --</option>
+                            <option value="Paket Geprek Jontor Original">Paket Geprek Jontor Original - Rp 18.000</option>
+                            <option value="Paket Geprek Mozzarella">Paket Geprek Mozzarella - Rp 24.000</option>
+                            <option value="Paket Geprek Sambal Matah">Paket Geprek Sambal Matah - Rp 20.000</option>
+                        </select>
+                    </div>
+                    <div class="mb-3">
+                        <label class="form-label fw-semibold">Pilih Level Pedas</label>
+                        <select class="form-select" id="level" required>
+                            <option value="Level 0: Tanpa Cabai">Level 0: Santai (Tanpa Cabai)</option>
+                            <option value="Level 1: Pedas Manis">Level 1: Pemula</option>
+                            <option value="Level 3: Garang">Level 3: Lumayan Jontor</option>
+                            <option value="Level 5: Penuh Cobaan">Level 5: Auto Jontor!</option>
+                        </select>
+                    </div>
+                    <div class="mb-3">
+                        <label class="form-label fw-semibold">Metode Pembayaran</label>
+                        <select class="form-select" id="metode" required>
+                            <option value="E-Wallet (Dana/OVO/Gopay)">E-Wallet (Dana/OVO/Gopay)</option>
+                            <option value="Cash on Delivery (COD) / Bayar di Tempat">Cash on Delivery (COD)</option>
+                        </select>
+                    </div>
+                    <button type="submit" class="btn btn-danger w-100 fw-bold mt-3 py-2 fs-5">Konfirmasi Pesanan</button>
+                </form>
+            </div>
+        </div>
+    </div>
+</main>
+
+<!-- JAVASCRIPT FOR ORDER INTERACTION -->
+<script>
+    document.getElementById('formGeprek').addEventListener('submit', function(event) {
+        event.preventDefault(); // Menghentikan halaman agar tidak reload otomatis
+        
+        // Mengambil data inputan user
+        const nama = document.getElementById('nama').value;
+        const menu = document.getElementById('menu').value;
+        const level = document.getElementById('level').value;
+        const metode = document.getElementById('metode').value;
+
+        // Pop-up Alert Interaktif HTML/JS
+        alert(`🔥 PESANAN BERHASIL DICATAT! 🔥\n\nHalo Kak ${nama},\nTerima kasih telah memesan "${menu}" dengan tingkat pedas "${level}".\n\nMetode Pembayaran: ${metode}.\n\nPesanan Anda sedang kami siapkan di dapur!`);
+        
+        // Mengosongkan form kembali setelah klik OK
+        this.reset();
+    });
+</script>
+
+<!-- Gunakan Footer yang sama dari index.html -->
